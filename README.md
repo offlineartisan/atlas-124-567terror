@@ -1,10 +1,16 @@
 # atlas-124-567terror
 
-Circuit sim of the Glitchwave 567 pedal (LM567 tone-decoder IC mistracking into square-wave sputters)
+**Decoder sputter** · Break up a signal with a tracking decoder circuit.
+
+![Atlas 124 Decoder sputter CLAP editor with Centre, Lock, Starve and Blend controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [jdg511/567Terror](https://github.com/jdg511/567Terror) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Circuit sim of the Glitchwave 567 pedal (LM567 tone-decoder IC mistracking into square-wave sputters)
 
 ## Download (Linux & macOS CLAP)
 
